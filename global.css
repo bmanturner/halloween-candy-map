@@ -1,0 +1,89 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+@import "nativewind/theme";
+
+/* Native theme tokens must be concrete colors for NativeWind on iOS and Android. */
+@theme inline {
+  --color-primary: #f97316;
+  --color-primary-foreground: #fff7ed;
+  --color-card: #17111f;
+  --color-secondary: #2a1938;
+  --color-secondary-foreground: #fff7ed;
+  --color-background: #0b0713;
+  --color-popover: #17111f;
+  --color-popover-foreground: #fff7ed;
+  --color-muted: #24182f;
+  --color-muted-foreground: #a7adba;
+  --color-destructive: #ef4444;
+  --color-foreground: #fff7ed;
+  --color-border: #6d597a;
+  --color-input: #2f233b;
+  --color-ring: #f97316;
+  --color-accent: #84cc16;
+  --color-accent-foreground: #0b0713;
+
+  --color-night-50: #f6f1ff;
+  --color-night-100: #eee4ff;
+  --color-night-200: #deccff;
+  --color-night-300: #c6a3ff;
+  --color-night-400: #a66bff;
+  --color-night-500: #8b35f5;
+  --color-night-600: #7620d8;
+  --color-night-700: #5f1aa8;
+  --color-night-800: #24182f;
+  --color-night-900: #17111f;
+  --color-night-950: #0b0713;
+
+  --color-pumpkin-50: #fff7ed;
+  --color-pumpkin-100: #ffedd5;
+  --color-pumpkin-200: #fed7aa;
+  --color-pumpkin-300: #fdba74;
+  --color-pumpkin-400: #fb923c;
+  --color-pumpkin-500: #f97316;
+  --color-pumpkin-600: #ea580c;
+  --color-pumpkin-700: #c2410c;
+  --color-pumpkin-800: #9a3412;
+  --color-pumpkin-900: #7c2d12;
+  --color-pumpkin-950: #431407;
+
+  --color-witch-50: #faf5ff;
+  --color-witch-100: #f3e8ff;
+  --color-witch-200: #e9d5ff;
+  --color-witch-300: #d8b4fe;
+  --color-witch-400: #c084fc;
+  --color-witch-500: #a855f7;
+  --color-witch-600: #9333ea;
+  --color-witch-700: #7e22ce;
+  --color-witch-800: #6b21a8;
+  --color-witch-900: #581c87;
+  --color-witch-950: #3b0764;
+
+  --color-candy-corn: #facc15;
+  --color-candy-apple: #ef4444;
+  --color-candy-mint: #6ee7b7;
+
+  --color-bone-50: #fff7ed;
+  --color-bone-100: #ffedd5;
+  --color-bone-200: #fed7aa;
+  --color-bone-300: #fdba74;
+  --color-bone-400: #fb923c;
+  --color-bone-500: #f97316;
+  --color-bone-600: #ea580c;
+  --color-bone-700: #c2410c;
+  --color-bone-800: #9a3412;
+  --color-bone-900: #7c2d12;
+  --color-bone-950: #431407;
+
+  --color-ghost-50: #f8fafc;
+  --color-ghost-100: #f1f5f9;
+  --color-ghost-200: #e2e8f0;
+  --color-ghost-300: #cbd5e1;
+  --color-ghost-400: #94a3b8;
+  --color-ghost-500: #a7adba;
+  --color-ghost-600: #64748b;
+  --color-ghost-700: #475569;
+  --color-ghost-800: #334155;
+  --color-ghost-900: #1e293b;
+  --color-ghost-950: #0f172a;
+}

@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Halloween Candy Map",
+    "slug": "halloween-candy-map",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "halloween-candy-map",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.halloweencandymap.prototype",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Halloween Candy Map uses your location to find nearby houses for neighborhood candy ratings."
+      }
+    },
+    "android": {
+      "package": "com.halloweencandymap.prototype",
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Halloween Candy Map uses your location to find nearby houses for neighborhood candy ratings."
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Native build output
+android/
+ios/
+build/
+*.apk
+*.aab
+*.ipa
+
+# Metro / React Native
+.metro-cache/
+.expo-shared/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local app data
+server/data/*.json
+!server/data/.gitkeep
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Testing / coverage
+coverage/
